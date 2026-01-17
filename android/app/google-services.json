@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "455353861344",
+    "project_id": "breastfriend-f5963",
+    "storage_bucket": "breastfriend-f5963.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:455353861344:android:69625f82760a66915b7c85",
+        "android_client_info": {
+          "package_name": "com.example.breastfriend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7C78y0stcVKsUcb2qs8JUF-_B1Qs5ygY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:455353861344:android:dafd530351cf55275b7c85",
+        "android_client_info": {
+          "package_name": "com.example.breastieku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7C78y0stcVKsUcb2qs8JUF-_B1Qs5ygY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

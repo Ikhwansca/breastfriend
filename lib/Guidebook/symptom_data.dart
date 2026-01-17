@@ -1,0 +1,23 @@
+const List<String> symptomImageList = [
+  'assets/symptom/1.png',
+  'assets/symptom/2.png',
+  'assets/symptom/3.png',
+  'assets/symptom/4.png',
+  'assets/symptom/5.png',
+  'assets/symptom/6.png',
+  'assets/symptom/7.png',
+  'assets/symptom/8.png',
+  'assets/symptom/9.png',
+  'assets/symptom/10.png',
+  'assets/symptom/11.png',
+  'assets/symptom/12.png',
+  'assets/symptom/13.png',
+  'assets/symptom/14.png',
+  'assets/symptom/15.png',
+  'assets/symptom/16.png',
+  'assets/symptom/17.png',
+  'assets/symptom/18.png',
+  'assets/symptom/19.png',
+  'assets/symptom/20.png',
+];
+
